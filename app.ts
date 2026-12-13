@@ -1,4 +1,3 @@
-import inspector from "node:inspector";
 import Homey from "homey";
 
 import { createRandomDinner } from "./lib/create-random-dinner.js";
@@ -7,8 +6,6 @@ import type { CreateRandomDinnerArgs, RandomDinnerContext } from "./types/random
 
 type SettingKey = "predefinedFood" | "predefinedNonsense" | "predefinedToiletWords" | "predefinedCookingMethods" | "ownFood" | "ownNonsense" | "ownToiletWords";
 
-const DEBUGGER_PORT = 9222;
-const DEBUGGER_HOST = "0.0.0.0";
 const RANDOM_DINNER_TOKEN_ID = "random_dinner";
 const CREATE_RANDOM_DINNER_CARD_ID = "create_random_dinner";
 const OWN_SETTING_KEYS: SettingKey[] = ["ownFood", "ownNonsense", "ownToiletWords"];
@@ -59,25 +56,11 @@ const getAppName = (): string => {
   return isRecord(name) && typeof name["en"] === "string" ? name["en"] : "Random dinner";
 };
 
-const attachDebugger = (log: (...args: unknown[]) => void): void => {
-  try {
-    inspector.waitForDebugger();
-    log("Attached inspector");
-  } catch {
-    inspector.open(DEBUGGER_PORT, DEBUGGER_HOST, true);
-    log(`Attached inspector:${DEBUGGER_PORT}`);
-  }
-};
-
 export default class RandomDinnerApp extends Homey.App {
   private randomDinnerTokenHandle: Homey.FlowToken | null = null;
 
   override async onInit(): Promise<void> {
     this.log(`${getAppName()} v${Homey.manifest.version} is running...`);
-
-    if (process.env["DEBUG"] === "1") {
-      attachDebugger(this.log.bind(this));
-    }
 
     const language: string = this.homey.i18n.getLanguage();
     this.storePredefinedSettings(language);
