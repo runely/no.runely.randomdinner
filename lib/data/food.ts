@@ -122,7 +122,7 @@ export const foodList: LanguageValues[] = [
     ]
   },
   {
-    lang: "sp",
+    lang: "es",
     values: [
       "tomate",
       "maíz",

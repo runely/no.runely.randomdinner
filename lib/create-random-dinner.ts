@@ -51,7 +51,12 @@ const pickRandomFood = (context: RandomDinnerContext, requestedCount: number, in
 const addPredefinedIngredients = (context: RandomDinnerContext, ingredients: string[], type: IngredientType, language: string, label: string): void => {
   const predefined: string[] = getTranslation(type, language).values;
   context.log(`Including ${predefined.length} predefined ${label}`);
-  ingredients.push(...predefined);
+
+  predefined.forEach((item: string) => {
+    if (!ingredients.includes(item)) {
+      ingredients.push(item);
+    }
+  });
 };
 
 const addOwnIngredients = (context: RandomDinnerContext, ingredients: string[], ownIngredients: string[], labels: OwnIngredientLabels): void => {

@@ -22,7 +22,7 @@ export const toiletWordList: LanguageValues[] = [
     values: ["popel", "unterhose", "kackwindel", "kacke", "kotze", "rotz", "popotuch", "bh", "furz", "windel", "pups", "schleichpups", "hintern"]
   },
   {
-    lang: "sp",
+    lang: "es",
     values: ["moco", "calzoncillo", "pañal de caca", "caca", "vómito", "moco", "toallita para el trasero", "sujetador", "pedo", "pañal", "pedo", "pedo silencioso", "culo"]
   },
   {

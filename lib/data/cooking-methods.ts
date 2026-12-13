@@ -157,7 +157,7 @@ export const cookingMethodList: LanguageValues[] = [
     ]
   },
   {
-    lang: "sp",
+    lang: "es",
     values: [
       "gratinar",
       "frito",

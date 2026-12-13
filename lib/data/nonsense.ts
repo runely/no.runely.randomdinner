@@ -147,7 +147,7 @@ export const nonsenseList: LanguageValues[] = [
     ]
   },
   {
-    lang: "sp",
+    lang: "es",
     values: [
       "pan de mono",
       "plástico",
