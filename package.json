@@ -1,14 +1,22 @@
 {
   "name": "no.runely.randomdinner",
   "version": "1.0.0",
-  "main": "app.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4"
+    "@tsconfig/node22": "^22.0.7",
+    "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2"
   },
   "scripts": {
-    "test": "npx @biomejs/biome check",
+    "build": "tsc",
+    "lint": "npx @biomejs/biome check",
     "lint:fix": "npx @biomejs/biome check --write",
+    "test": "npm run lint && tsc --noEmit",
     "homey-run": "npm run test && homey app run",
     "homey-install": "npm run test && homey app install",
     "homey-publish": "npm run test && homey app publish"
