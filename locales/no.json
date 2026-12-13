@@ -1,27 +1,27 @@
 {
-    "settings": {
-        "title": "Tilfeldig middag",
-        "predefined": {
-            "title": "Forhåndsdefinerte ord (ikke redigerbare)",
-            "food": "Forhåndsdefinert mat",
-            "nonsense": "Forhåndsdefinert tullball",
-            "toiletwords": "Forhåndsdefinerte toalettord",
-            "cookingmethods": "Forhåndsdefinert tilberedningsmetoder"
-        },
-        "own": {
-            "title": "Egendefinerte ord",
-            "food": "Egendefinert mat",
-            "nonsense": "Egendefinert tullball",
-            "toiletwords": "Egendefinerte toalettord"
-        },
-        "save": "Lagre",
-        "saved_alert": "Lagret"
+  "settings": {
+    "title": "Tilfeldig middag",
+    "predefined": {
+      "title": "Forhåndsdefinerte ord (ikke redigerbare)",
+      "food": "Forhåndsdefinert mat",
+      "nonsense": "Forhåndsdefinert tullball",
+      "toiletwords": "Forhåndsdefinerte toalettord",
+      "cookingmethods": "Forhåndsdefinert tilberedningsmetoder"
     },
-    "flowTokens": {
-        "random_dinner": "Tilfeldig middag"
+    "own": {
+      "title": "Egendefinerte ord",
+      "food": "Egendefinert mat",
+      "nonsense": "Egendefinert tullball",
+      "toiletwords": "Egendefinerte toalettord"
     },
-    "dinner": {
-        "dinner_split": "med",
-        "dinner_cooking_split": "ved siden av"
-    }
+    "save": "Lagre",
+    "saved_alert": "Lagret"
+  },
+  "flowTokens": {
+    "random_dinner": "Tilfeldig middag"
+  },
+  "dinner": {
+    "dinner_split": "med",
+    "dinner_cooking_split": "ved siden av"
+  }
 }

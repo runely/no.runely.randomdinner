@@ -3,19 +3,14 @@
   "version": "1.0.0",
   "main": "app.js",
   "devDependencies": {
-    "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4",
-    "standard": "^17.1.2"
+    "@biomejs/biome": "2.6.10",
+    "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4"
   },
   "scripts": {
-    "test": "standard",
-    "fix": "standard --fix",
+    "test": "npx @biomejs/biome check",
+    "lint:fix": "npx @biomejs/biome check --write",
     "homey-run": "npm run test && homey app run",
     "homey-install": "npm run test && homey app install",
     "homey-publish": "npm run test && homey app publish"
-  },
-  "standard": {
-    "ignore": [
-      "settings/*.js"
-    ]
   }
 }

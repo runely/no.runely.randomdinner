@@ -1,79 +1,41 @@
-// a method named 'onHomeyReady' must be present in your code
-function onHomeyReady (Homey) {
-  // Tell Homey we're ready to be displayed
-  Homey.ready()
+const predefinedSettingKeys = ["predefinedFood", "predefinedNonsense", "predefinedToiletWords", "predefinedCookingMethods"];
+const ownSettingKeys = ["ownFood", "ownNonsense", "ownToiletWords"];
 
-  // buttons
-  const saveElement = document.getElementById('save')
-
-  // vars
-  const predefinedFood = 'predefinedFood'
-  const predefinedNonsense = 'predefinedNonsense'
-  const predefinedToiletWords = 'predefinedToiletWords'
-  const predefinedCookingMethods = 'predefinedCookingMethods'
-  const ownFood = 'ownFood'
-  const ownNonsense = 'ownNonsense'
-  const ownToiletWords = 'ownToiletWords'
-
-  Homey.get(predefinedFood, (err, predefined) => {
-    if (err) return Homey.alert(err)
-    doGet(predefined, predefinedFood)
-  })
-
-  Homey.get(predefinedNonsense, (err, predefined) => {
-    if (err) return Homey.alert(err)
-    doGet(predefined, predefinedNonsense)
-  })
-
-  Homey.get(predefinedToiletWords, (err, predefined) => {
-    if (err) return Homey.alert(err)
-    doGet(predefined, predefinedToiletWords)
-  })
-
-  Homey.get(predefinedCookingMethods, (err, predefined) => {
-    if (err) return Homey.alert(err)
-    doGet(predefined, predefinedCookingMethods)
-  })
-  
-  Homey.get(ownFood, (err, own) => {
-    if (err) return Homey.alert(err)
-    doGet(own, ownFood)
-  })
-
-  Homey.get(ownNonsense, (err, own) => {
-    if (err) return Homey.alert(err)
-    doGet(own, ownNonsense)
-  })
-
-  Homey.get(ownToiletWords, (err, own) => {
-    if (err) return Homey.alert(err)
-    doGet(own, ownToiletWords)
-  })
-
-  // save settings
-  saveElement.addEventListener('click', function (_) {
-    Homey.set(ownFood, doSave(ownFood), function (err) {
-      if (err) return Homey.alert(err)
-    })
-
-    Homey.set(ownNonsense, doSave(ownNonsense), function (err) {
-      if (err) return Homey.alert(err)
-    })
-
-    Homey.set(ownToiletWords, doSave(ownToiletWords), function (err) {
-      if (err) return Homey.alert(err)
-    })
-
-    Homey.alert(Homey.__('settings.saved_alert'), 'info')
-  })
-}
-
-function doGet(value, id) {
-  if (value) {
-    document.getElementById(id).value = value.join('\n')
+const showSetting = (value, id) => {
+  if (!value) {
+    return;
   }
-}
 
-function doSave(id) {
-  return document.getElementById(id).value.split('\n')
+  document.getElementById(id).value = value.join("\n");
+};
+
+const readSetting = (id) => document.getElementById(id).value.split("\n");
+
+// biome-ignore lint/correctness/noUnusedVariables: Homey calls the global onHomeyReady when the settings page is loaded
+function onHomeyReady(Homey) {
+  Homey.ready();
+
+  const saveElement = document.getElementById("save");
+
+  [...predefinedSettingKeys, ...ownSettingKeys].forEach((key) => {
+    Homey.get(key, (err, value) => {
+      if (err) {
+        return Homey.alert(err);
+      }
+
+      showSetting(value, key);
+    });
+  });
+
+  saveElement.addEventListener("click", () => {
+    ownSettingKeys.forEach((key) => {
+      Homey.set(key, readSetting(key), (err) => {
+        if (err) {
+          return Homey.alert(err);
+        }
+      });
+    });
+
+    Homey.alert(Homey.__("settings.saved_alert"), "info");
+  });
 }
