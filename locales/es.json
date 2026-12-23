@@ -5,14 +5,14 @@
       "title": "Palabras predefinidas (no editables)",
       "food": "Comida predefinida",
       "nonsense": "Tonterías predefinidas",
-      "toiletwords": "Palabras de baño predefinidas",
-      "cookingmethods": "Métodos de cocción predefinidos"
+      "toilet_words": "Palabras de baño predefinidas",
+      "cooking_methods": "Métodos de cocción predefinidos"
     },
     "own": {
       "title": "Palabras personalizadas",
       "food": "Comida personalizada",
       "nonsense": "Tonterías personalizadas",
-      "toiletwords": "Palabras de baño personalizadas"
+      "toilet_words": "Palabras de baño personalizadas"
     },
     "save": "Guardar",
     "saved_alert": "Guardado"

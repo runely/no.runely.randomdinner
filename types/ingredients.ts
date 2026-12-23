@@ -1,4 +1,4 @@
-export type IngredientType = "food" | "nonsense" | "toiletwords" | "cookingmethod";
+export type IngredientType = "food" | "nonsense" | "toilet_words" | "cooking_method";
 
 export type LanguageValues = {
   lang: string;

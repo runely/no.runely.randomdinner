@@ -5,14 +5,14 @@
       "title": "Vordefinierte Wörter (nicht bearbeitbar)",
       "food": "Vordefinierte Lebensmittel",
       "nonsense": "Vordefinierter Unsinn",
-      "toiletwords": "Vordefinierte Toilettenwörter",
-      "cookingmethods": "Vordefinierte Kochmethoden"
+      "toilet_words": "Vordefinierte Toilettenwörter",
+      "cooking_methods": "Vordefinierte Kochmethoden"
     },
     "own": {
       "title": "Eigene Wörter",
       "food": "Eigene Lebensmittel",
       "nonsense": "Eigener Unsinn",
-      "toiletwords": "Eigene Toilettenwörter"
+      "toilet_words": "Eigene Toilettenwörter"
     },
     "save": "Speichern",
     "saved_alert": "Gespeichert"

@@ -9,8 +9,8 @@ const FALLBACK_LANGUAGE = "en";
 const languageValuesByType: Record<IngredientType, LanguageValues[]> = {
   food: foodList,
   nonsense: nonsenseList,
-  toiletwords: toiletWordList,
-  cookingmethod: cookingMethodList
+  toilet_words: toiletWordList,
+  cooking_method: cookingMethodList
 };
 
 export const getTranslation = (type: IngredientType, language: string): Translation => {

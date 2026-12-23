@@ -5,14 +5,14 @@
       "title": "Mots prédéfinis (non modifiables)",
       "food": "Nourriture prédéfinie",
       "nonsense": "Non-sens prédéfinis",
-      "toiletwords": "Mots de toilettes prédéfinis",
-      "cookingmethods": "Méthodes de cuisson prédéfinies"
+      "toilet_words": "Mots de toilettes prédéfinis",
+      "cooking_methods": "Méthodes de cuisson prédéfinies"
     },
     "own": {
       "title": "Mots personnalisés",
       "food": "Nourriture personnalisée",
       "nonsense": "Non-sens personnalisés",
-      "toiletwords": "Mots de toilettes personnalisés"
+      "toilet_words": "Mots de toilettes personnalisés"
     },
     "save": "Enregistrer",
     "saved_alert": "Enregistré"

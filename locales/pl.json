@@ -5,14 +5,14 @@
       "title": "Wstępnie zdefiniowane słowa (nie do edycji)",
       "food": "Wstępnie zdefiniowane jedzenie",
       "nonsense": "Wstępnie zdefiniowane bzdury",
-      "toiletwords": "Wstępnie zdefiniowane słowa toaletowe",
-      "cookingmethods": "Wstępnie zdefiniowane metody gotowania"
+      "toilet_words": "Wstępnie zdefiniowane słowa toaletowe",
+      "cooking_methods": "Wstępnie zdefiniowane metody gotowania"
     },
     "own": {
       "title": "Własne słowa",
       "food": "Własne jedzenie",
       "nonsense": "Własne bzdury",
-      "toiletwords": "Własne słowa toaletowe"
+      "toilet_words": "Własne słowa toaletowe"
     },
     "save": "Zapisz",
     "saved_alert": "Zapisano"

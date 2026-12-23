@@ -5,14 +5,14 @@
       "title": "Fördefinierade ord (kan ej redigeras)",
       "food": "Fördefinierad mat",
       "nonsense": "Fördefinierat nonsens",
-      "toiletwords": "Fördefinierade toalettord",
-      "cookingmethods": "Fördefinierade tillagningsmetoder"
+      "toilet_words": "Fördefinierade toalettord",
+      "cooking_methods": "Fördefinierade tillagningsmetoder"
     },
     "own": {
       "title": "Egna ord",
       "food": "Egen mat",
       "nonsense": "Eget nonsens",
-      "toiletwords": "Egna toalettord"
+      "toilet_words": "Egna toalettord"
     },
     "save": "Spara",
     "saved_alert": "Sparat"

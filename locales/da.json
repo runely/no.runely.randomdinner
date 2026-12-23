@@ -5,14 +5,14 @@
       "title": "Foruddefinerede ord (ikke redigerbar)",
       "food": "Foruddefineret mad",
       "nonsense": "Foruddefineret vrøvl",
-      "toiletwords": "Foruddefinerede toiletord",
-      "cookingmethods": "Foruddefinerede tilberedningsmetoder"
+      "toilet_words": "Foruddefinerede toiletord",
+      "cooking_methods": "Foruddefinerede tilberedningsmetoder"
     },
     "own": {
       "title": "Egne ord",
       "food": "Egen mad",
       "nonsense": "Eget vrøvl",
-      "toiletwords": "Egne toiletord"
+      "toilet_words": "Egne toiletord"
     },
     "save": "Gem",
     "saved_alert": "Gemt"

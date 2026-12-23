@@ -5,14 +5,14 @@
       "title": "Parole predefinite (non modificabili)",
       "food": "Cibo predefinito",
       "nonsense": "Assurdità predefinite",
-      "toiletwords": "Parole di bagno predefinite",
-      "cookingmethods": "Metodi di cottura predefiniti"
+      "toilet_words": "Parole di bagno predefinite",
+      "cooking_methods": "Metodi di cottura predefiniti"
     },
     "own": {
       "title": "Parole personalizzate",
       "food": "Cibo personalizzato",
       "nonsense": "Assurdità personalizzate",
-      "toiletwords": "Parole di bagno personalizzate"
+      "toilet_words": "Parole di bagno personalizzate"
     },
     "save": "Salva",
     "saved_alert": "Salvato"

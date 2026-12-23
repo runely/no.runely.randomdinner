@@ -5,14 +5,14 @@
       "title": "Forhåndsdefinerte ord (ikke redigerbare)",
       "food": "Forhåndsdefinert mat",
       "nonsense": "Forhåndsdefinert tullball",
-      "toiletwords": "Forhåndsdefinerte toalettord",
-      "cookingmethods": "Forhåndsdefinert tilberedningsmetoder"
+      "toilet_words": "Forhåndsdefinerte toalettord",
+      "cooking_methods": "Forhåndsdefinert tilberedningsmetoder"
     },
     "own": {
       "title": "Egendefinerte ord",
       "food": "Egendefinert mat",
       "nonsense": "Egendefinert tullball",
-      "toiletwords": "Egendefinerte toalettord"
+      "toilet_words": "Egendefinerte toalettord"
     },
     "save": "Lagre",
     "saved_alert": "Lagret"

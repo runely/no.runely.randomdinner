@@ -5,14 +5,14 @@
       "title": "Vooraf gedefinieerde woorden (niet bewerkbaar)",
       "food": "Vooraf gedefinieerd voedsel",
       "nonsense": "Vooraf gedefinieerde onzin",
-      "toiletwords": "Vooraf gedefinieerde toiletwoorden",
-      "cookingmethods": "Vooraf gedefinieerde kookmethoden"
+      "toilet_words": "Vooraf gedefinieerde toiletwoorden",
+      "cooking_methods": "Vooraf gedefinieerde kookmethoden"
     },
     "own": {
       "title": "Eigen woorden",
       "food": "Eigen voedsel",
       "nonsense": "Eigen onzin",
-      "toiletwords": "Eigen toiletwoorden"
+      "toilet_words": "Eigen toiletwoorden"
     },
     "save": "Opslaan",
     "saved_alert": "Opgeslagen"

@@ -78,8 +78,8 @@ export default class RandomDinnerApp extends Homey.App {
   private storePredefinedSettings(language: string): void {
     this.homey.settings.set("predefinedFood" satisfies SettingKey, getTranslation("food", language).values);
     this.homey.settings.set("predefinedNonsense" satisfies SettingKey, getTranslation("nonsense", language).values);
-    this.homey.settings.set("predefinedToiletWords" satisfies SettingKey, getTranslation("toiletwords", language).values);
-    this.homey.settings.set("predefinedCookingMethods" satisfies SettingKey, getTranslation("cookingmethod", language).values);
+    this.homey.settings.set("predefinedToiletWords" satisfies SettingKey, getTranslation("toilet_words", language).values);
+    this.homey.settings.set("predefinedCookingMethods" satisfies SettingKey, getTranslation("cooking_method", language).values);
   }
 
   private initializeOwnSettings(): void {
