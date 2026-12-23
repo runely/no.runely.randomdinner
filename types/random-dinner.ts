@@ -1,8 +1,3 @@
-export type RandomDinnerContext = {
-  log: (...args: unknown[]) => void;
-  translate: (key: string) => string;
-};
-
 export type RandomDinnerOptions = {
   ingredientCount: number;
   includePredefinedFood: boolean;

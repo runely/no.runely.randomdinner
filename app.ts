@@ -2,7 +2,7 @@ import Homey from "homey";
 
 import { createRandomDinner } from "./lib/create-random-dinner.js";
 import { getTranslation } from "./lib/get-translation.js";
-import type { CreateRandomDinnerArgs, RandomDinnerContext } from "./types/random-dinner.js";
+import type { CreateRandomDinnerArgs } from "./types/random-dinner.js";
 
 type SettingKey = "predefinedFood" | "predefinedNonsense" | "predefinedToiletWords" | "predefinedCookingMethods" | "ownFood" | "ownNonsense" | "ownToiletWords";
 
@@ -103,12 +103,7 @@ export default class RandomDinnerApp extends Homey.App {
       return false;
     }
 
-    const context: RandomDinnerContext = {
-      log: this.log.bind(this),
-      translate: (key: string): string => this.homey.__(key)
-    };
-
-    const dinner: string = createRandomDinner(context, {
+    const dinner: string = createRandomDinner(this, {
       ingredientCount: args.ingredient_count,
       includePredefinedFood: args.include_predefined_food,
       includePredefinedNonsense: args.include_predefined_nonsense,
