@@ -17,7 +17,7 @@
     "lint": "npx @biomejs/biome check",
     "lint:fix": "npx @biomejs/biome check --write",
     "test": "npm run lint && tsc --noEmit",
-    "homey-run": "npm run test && homey app run",
+    "homey-run": "npm run test && homey app run --remote",
     "homey-install": "npm run test && homey app install",
     "homey-publish": "npm run test && homey app publish"
   }
