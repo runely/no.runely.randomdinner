@@ -16,5 +16,8 @@
   },
   "1.0.5": {
     "en": "Dependency updates"
+  },
+  "1.0.6": {
+    "en": "Dependency updates. Moved to TypeScript"
   }
 }
