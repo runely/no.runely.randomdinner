@@ -14,7 +14,7 @@
     "indentStyle": "space",
     "indentWidth": 2,
     "expand": "auto",
-    "includes": ["**", "!dist", "!node_modules", "!!package.json"]
+    "includes": ["**", "!dist", "!node_modules", "!!package.json", "!!app.json"]
   },
   "linter": {
     "enabled": true,
@@ -35,7 +35,7 @@
         "useBlockStatements": "error"
       }
     },
-    "includes": ["**", "!dist", "!node_modules", "!!package.json"]
+    "includes": ["**", "!dist", "!node_modules", "!!package.json", "!!app.json"]
   },
   "javascript": {
     "formatter": {
@@ -47,7 +47,13 @@
   },
   "overrides": [
     {
-      "includes": ["**", "!dist", "!node_modules", "!!package.json"],
+      "includes": [
+        "**",
+        "!dist",
+        "!node_modules",
+        "!!package.json",
+        "!!app.json"
+      ],
       "javascript": {
         "globals": []
       },

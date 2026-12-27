@@ -3,9 +3,7 @@
   "version": "1.0.6",
   "compatibility": ">=12.9.0",
   "sdk": 3,
-  "platforms": [
-    "local"
-  ],
+  "platforms": ["local"],
   "brandColor": "#FF6F61",
   "name": {
     "en": "Random dinner",
@@ -31,9 +29,7 @@
     "nl": "Geef Homey de kans om grappig te zijn door willekeurige onzin-diners te maken",
     "pl": "Daj Homey możliwość bycia zabawnym, tworząc losowe nonsensowe kolacje"
   },
-  "category": [
-    "tools"
-  ],
+  "category": ["tools"],
   "permissions": [],
   "images": {
     "large": "/assets/images/large.png",
@@ -44,56 +40,16 @@
     "email": "runely85@gmail.com"
   },
   "tags": {
-    "en": [
-      "fun",
-      "dinner",
-      "random"
-    ],
-    "no": [
-      "morsom",
-      "middag",
-      "tilfeldig"
-    ],
-    "sv": [
-      "rolig",
-      "middag",
-      "slump"
-    ],
-    "da": [
-      "sjov",
-      "middag",
-      "tilfældig"
-    ],
-    "de": [
-      "Spaß",
-      "Abendessen",
-      "zufällig"
-    ],
-    "es": [
-      "divertido",
-      "cena",
-      "aleatorio"
-    ],
-    "fr": [
-      "amusant",
-      "dîner",
-      "aléatoire"
-    ],
-    "it": [
-      "divertente",
-      "cena",
-      "casuale"
-    ],
-    "nl": [
-      "leuk",
-      "diner",
-      "willekeurig"
-    ],
-    "pl": [
-      "zabawa",
-      "kolacja",
-      "losowy"
-    ]
+    "en": ["fun", "dinner", "random"],
+    "no": ["morsom", "middag", "tilfeldig"],
+    "sv": ["rolig", "middag", "slump"],
+    "da": ["sjov", "middag", "tilfældig"],
+    "de": ["Spaß", "Abendessen", "zufällig"],
+    "es": ["divertido", "cena", "aleatorio"],
+    "fr": ["amusant", "dîner", "aléatoire"],
+    "it": ["divertente", "cena", "casuale"],
+    "nl": ["leuk", "diner", "willekeurig"],
+    "pl": ["zabawa", "kolacja", "losowy"]
   },
   "bugs": {
     "url": "https://github.com/runely/no.runely.randomdinner/issues"
